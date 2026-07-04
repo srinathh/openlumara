@@ -1,5 +1,7 @@
 # OpenLumara Architecture Overview
 
+> **New to this codebase?** Read the [Code Walkthrough](../openlumara_code_walkthrough/README.md) first — it's a narrative, file-and-line-referenced tour of the whole system. This page is the condensed reference version for once you already know the shape of things.
+
 OpenLumara is designed as a modular, highly efficient AI agent framework. Its architecture is centered around a core management system that orchestrates communication, intelligence, and persistence.
 
 ## High-Level Architecture
